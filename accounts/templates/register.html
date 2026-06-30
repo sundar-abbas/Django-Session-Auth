@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}Register Yourself{% endblock %}
+{%block content %}
+<div class="container">
+  <h1 class="text-center">Register Yourself</h1>
+  <form method="post" class="mx-auto col-6">
+    {% csrf_token %}
+    <input type="text" name="username" placeholder="Enter Username" class="form-control mb-3" />
+    <input
+      type="password"
+      placeholder="Enter Password"
+      class="form-control mb-3"
+      name="password"
+    />
+    <button class="btn btn-success" type="submit">Save</button>
+    <a href="{% url 'Login' %}" class="link-secondary"
+      >Already Have An Account ?</a
+    >
+  </form>
+</div>
+{% endblock %}
